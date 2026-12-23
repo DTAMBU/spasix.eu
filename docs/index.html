@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPASIX</title>
+<meta name="description" content="SPASIX designs hexapod-based motion systems. Platforms that move a payload in every direction with precision.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SPASIX">
+<meta property="og:title" content="SPASIX">
+<meta property="og:description" content="SPASIX designs hexapod-based motion systems. Platforms that move a payload in every direction with precision.">
+<meta property="og:url" content="https://spasix.eu/">
+<meta property="og:image" content="https://spasix.eu/media/spasix_apple_touch_180.png">
+<meta property="og:image:width" content="180">
+<meta property="og:image:height" content="180">
+<meta name="twitter:card" content="summary">
+<script>
+  // old links to the simulator's sections (spasix.eu/#how) go to its page now
+  (function () {
+    var old = ["moves", "mechanism", "fit", "how", "engineered"];
+    var h = location.hash.slice(1);
+    if (old.indexOf(h) >= 0) location.replace("simulator/#" + h);
+  })();
+</script>
+<link rel="icon" href="media/spasix_favicon_32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="media/spasix_favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="media/spasix_apple_touch_180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar">
+  <a class="brand" href="./"><img src="media/spasix_mark_white.png" width="44" height="44" alt=""><span>SPASIX</span></a>
+  <a class="bar-cta" href="https://www.linkedin.com/company/spasix/" target="_blank" rel="noopener">Follow on LinkedIn</a>
+</header>
+
+<main>
+  <section class="intro">
+    <h1>SPASIX</h1>
+    <p>Engineering motion.</p>
+  </section>
+
+  <section class="group" id="concepts">
+    <h2 class="group-title">Concepts</h2>
+  </section>
+  <section class="products">
+    <a class="card" href="simulator/index.html">
+      <img src="simulator/media/hero.jpg" alt="The SPASIX motion platform with its seat, wheel and pedals.">
+      <div class="card-text">
+        <h2>Simulator</h2>
+        <p>A six-axis motion platform, driven by car simulator signals.</p>
+        <span class="go">Discover &rarr;</span>
+      </div>
+    </a>
+    <a class="card" href="waterfall/index.html">
+      <img src="waterfall/media/hero.jpg" alt="Waterfall among the pines, its jet sweeping over a group of burning trees.">
+      <div class="card-text">
+        <h2>Waterfall</h2>
+        <p>A firefighting robot that finds the fire with a thermal camera and keeps the water on it with a hexapod.</p>
+        <span class="go">Discover &rarr;</span>
+      </div>
+    </a>
+    <a class="card" href="viper/index.html">
+      <img src="viper/media/hero.jpg" alt="Viper reaching for an arriving spacecraft.">
+      <div class="card-text">
+        <h2>Viper</h2>
+        <p>Two stacked hexapods, guided by computer vision, that catch a spacecraft in orbit, lock it in place and service it.</p>
+        <span class="go">Discover &rarr;</span>
+      </div>
+    </a>
+  </section>
+
+  <section class="group" id="lab">
+    <h2 class="group-title">In the lab</h2>
+    <p class="group-lead">A small working prototype, on the desk.</p>
+  </section>
+  <section class="lab">
+    <figure class="lab-item lab-wide">
+      <video muted loop autoplay playsinline preload="metadata" poster="media/lab_simulator.jpg" aria-label="A small Stewart platform on a desk, carrying a model car, tilts and moves while a car simulator runs on the monitor beside it."><source src="media/lab_simulator.mp4" type="video/mp4"><source src="media/lab_simulator.webm" type="video/webm"></video>
+      <figcaption>
+        <h3>A hexapod that moves with the car</h3>
+        <p>A desk-size test of the simulator: the platform tilts and shifts with the car's attitude, to recreate what the driver feels.</p>
+      </figcaption>
+    </figure>
+    <figure class="lab-item">
+      <video muted loop autoplay playsinline preload="metadata" poster="media/lab_vision.jpg" aria-label="A small Stewart platform with a camera on top, following a cup placed on a stand in front of it."><source src="media/lab_vision.mp4" type="video/mp4"><source src="media/lab_vision.webm" type="video/webm"></video>
+      <figcaption>
+        <h3>A hexapod that follows what it sees</h3>
+        <p>A Stewart platform tracking a target with computer vision.</p>
+      </figcaption>
+    </figure>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>SPASIX</span>
+  <span class="muted">spasix.eu</span>
+</footer>
+</body>
+</html>

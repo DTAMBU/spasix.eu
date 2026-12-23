@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPASIX Viper</title>
+<meta name="description" content="SPASIX Viper: two stacked hexapods that catch a spacecraft in orbit, lock it rigid and service it.">
+<link rel="icon" href="media/spasix_favicon_32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="media/spasix_favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="media/spasix_apple_touch_180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar">
+  <a class="brand" href="../index.html"><img src="media/spasix_mark_white.png" width="44" height="44" alt=""><span class="brand-name"><span>SPASIX</span><small>VIPER</small></span></a>
+  <a class="bar-cta" href="https://www.linkedin.com/company/spasix/" target="_blank" rel="noopener">Follow on LinkedIn</a>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <video class="bg" data-clip="hero" muted loop playsinline preload="auto" poster="media/hero.jpg">
+      <source src="media/hero.mp4" type="video/mp4">
+      <source src="media/hero.webm" type="video/webm">
+    </video>
+    <div class="shade"></div>
+    <div class="hero-text reveal">
+      <span class="tag">CONCEPT</span>
+      <h1>Viper</h1>
+      <p>Two stacked hexapods that catch a spacecraft in orbit, lock it rigid and service it.</p>
+    </div>
+    <a class="scroll-hint" href="#docking" aria-label="Scroll">&#8595;</a>
+  </section>
+
+  <section class="panel" id="docking">
+    <div class="copy reveal">
+      <h2>Guided by vision: catch, then lock</h2>
+      <p>Cameras track markers on the spacecraft as it approaches.</p>
+    </div>
+    <div class="pair">
+      <figure class="clip still reveal">
+        <video data-clip="vision" muted loop playsinline preload="metadata" poster="media/vision.jpg" aria-label="The approach seen through the servicer's camera: the spacecraft and its fiducial markers growing in view.">
+          <source src="media/vision.mp4" type="video/mp4">
+          <source src="media/vision.webm" type="video/webm">
+        </video>
+      </figure>
+      <figure class="clip still reveal">
+        <video data-clip="docking" muted loop playsinline preload="metadata" poster="media/docking.jpg" aria-label="Viper extends, catches the arriving spacecraft on its ring, retracts and bolts it in place.">
+          <source src="media/docking.mp4" type="video/mp4">
+          <source src="media/docking.webm" type="video/webm">
+        </video>
+      </figure>
+    </div>
+  </section>
+
+  <section class="panel" id="motion">
+    <div class="copy reveal">
+      <h2>Twelve degrees of freedom</h2>
+      <p>Two hexapods give twelve degrees of freedom. The spare six give Viper more reach and keep it working even if up to three motors fail.</p>
+    </div>
+    <div class="pair">
+      <div class="half reveal">
+        <figure class="clip still">
+          <video data-clip="envelope" muted loop playsinline preload="metadata" poster="media/envelope.jpg" aria-label="Viper tilted and offset toward a corner of its capture envelope.">
+            <source src="media/envelope.mp4" type="video/mp4">
+            <source src="media/envelope.webm" type="video/webm">
+          </video>
+        </figure>
+      </div>
+      <div class="half reveal">
+        <figure class="clip still">
+          <video data-clip="fault" muted loop playsinline preload="metadata" poster="media/fault.jpg" aria-label="Three actuators fail one after another and turn red, two in the lower hexapod and one in the upper; Viper keeps moving through the corners of its envelope with the other nine.">
+            <source src="media/fault.mp4" type="video/mp4">
+            <source src="media/fault.webm" type="video/webm">
+          </video>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel flip" id="bench">
+    <div class="copy reveal">
+      <h2>Tested on the ground</h2>
+      <p>A second hexapod flies a mock-up of the spacecraft into Viper, cameras and markers included, so docking is proven before flight.</p>
+    </div>
+    <figure class="clip still reveal">
+      <video data-clip="bench" muted loop playsinline preload="metadata" poster="media/bench.jpg" aria-label="Ground test bench: a hexapod hanging from a frame moves a mock-up of the spacecraft toward Viper.">
+        <source src="media/bench.mp4" type="video/mp4">
+        <source src="media/bench.webm" type="video/webm">
+      </video>
+    </figure>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>SPASIX</span>
+  <span class="muted">Rendered from the design model.</span>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

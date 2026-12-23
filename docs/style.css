@@ -1,0 +1,109 @@
+/* SPASIX - the brand's home: the same look as the product pages, a card per product. */
+:root {
+  --bg: #0b0c0f;
+  --bg-2: #121419;
+  --ink: #eef0f3;
+  --muted: #9aa1ab;
+  --accent: #ff6a1a;
+  --radius: 14px;
+  --gutter: clamp(16px, 4vw, 48px);
+  --max: 1240px;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100svh; display: flex; flex-direction: column;
+  background: var(--bg); color: var(--ink);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased; line-height: 1.5;
+}
+main { flex: 1; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+
+.bar {
+  position: fixed; inset: 0 0 auto 0; z-index: 10;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 14px var(--gutter);
+  background: linear-gradient(to bottom, rgba(11, 12, 15, 0.85), rgba(11, 12, 15, 0));
+}
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; letter-spacing: 0.18em; }
+.brand img { width: 44px; height: 44px; }
+.bar-cta {
+  text-decoration: none; font-size: 0.9rem; font-weight: 600; letter-spacing: 0.06em; white-space: nowrap;
+  padding: 8px 16px; border: 1px solid rgba(255, 255, 255, 0.35); border-radius: 999px;
+}
+.bar-cta:hover { border-color: var(--accent); color: var(--accent); }
+@media (max-width: 400px) {
+  .brand { gap: 8px; letter-spacing: 0.12em; }
+  .bar-cta { font-size: 0.8rem; padding: 6px 12px; letter-spacing: 0.02em; }
+}
+
+h1, h2 { font-weight: 800; letter-spacing: -0.02em; line-height: 1.02; margin: 0 0 12px; }
+h1 { font-size: clamp(2.8rem, 9vw, 6.5rem); }
+h2 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); }
+p { font-size: clamp(1.05rem, 1.8vw, 1.3rem); color: var(--muted); margin: 0 0 20px; }
+
+.intro { max-width: var(--max); margin: 0 auto; padding: clamp(120px, 20vh, 200px) var(--gutter) clamp(32px, 6vh, 64px); text-align: center; }
+
+.products {
+  max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter) clamp(48px, 8vh, 96px);
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 3vw, 32px);
+}
+.card {
+  display: flex; flex-direction: column; text-decoration: none; overflow: hidden;
+  background: var(--bg-2); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: var(--radius);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55); transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.card-text { padding: clamp(20px, 3vw, 32px); }
+.go { color: var(--accent); font-weight: 700; letter-spacing: 0.06em; }
+.card:hover { transform: translateY(-4px); border-color: rgba(255, 106, 26, 0.5); }
+
+.foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  padding: 28px var(--gutter); border-top: 1px solid rgba(255, 255, 255, 0.08); font-size: 0.9rem; letter-spacing: 0.1em; }
+.muted { color: var(--muted); letter-spacing: 0; }
+
+@media (max-width: 820px) { .products { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } }
+
+/* the home's two groups: Concepts (the product cards) and In the lab (a working prototype) */
+.group { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter) clamp(16px, 3vh, 28px); }
+.group-title { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 6px; }
+.group-lead { margin: 0; }
+.lab {
+  max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter) clamp(64px, 12vh, 140px);
+}
+/* one prototype: video on the left, text on the right */
+.lab-item { margin: 0; overflow: hidden; background: var(--bg-2); border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius); box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
+  display: grid; grid-template-columns: 3fr 2fr; align-items: center; }
+.lab-item img, .lab-item video { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.lab-item figcaption { padding: clamp(20px, 3vw, 40px); }
+.lab-item h3 { font-size: clamp(1.2rem, 2vw, 1.6rem); font-weight: 800; margin: 0 0 8px; }
+.lab-item p { margin: 0; font-size: clamp(0.98rem, 1.5vw, 1.1rem); }
+.lab-item a { color: var(--accent); }
+
+/* Concepts: the three cards stay side by side down to 820px, so none is left alone on a row */
+@media (min-width: 821px) and (max-width: 1100px) {
+  .products { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .card-text { padding: 18px; }
+  .card-text h2 { font-size: 1.5rem; }
+  .card-text p { font-size: 0.95rem; }
+}
+/* In the lab on a phone: narrower video, smaller text */
+@media (max-width: 820px) {
+  .lab-item { grid-template-columns: 42% 1fr; align-items: stretch; }
+  .lab-item video { aspect-ratio: auto; height: 100%; min-height: 170px; }
+  .lab-item figcaption { padding: 14px; align-self: center; }
+  .lab-item h3 { font-size: 1rem; }
+  .lab-item p { font-size: 0.88rem; }
+}
+/* a 16:9 clip shown whole; on a phone its text goes below */
+.lab-item + .lab-item { margin-top: clamp(16px, 3vw, 32px); }
+.lab-wide video { aspect-ratio: 16 / 9; }
+@media (max-width: 820px) {
+  .lab-wide { grid-template-columns: 1fr; }
+  .lab-wide video { aspect-ratio: 16 / 9; height: auto; min-height: 0; }
+}
